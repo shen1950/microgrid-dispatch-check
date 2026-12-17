@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "name": "4 时段合法示例",
+    "units": {
+      "power": "kW",
+      "energy": "kWh",
+      "time": "h"
+    }
+  },
+  "periods": [
+    {
+      "period": 1,
+      "start": "00:00",
+      "end": "01:00",
+      "duration_h": 1.0,
+      "load_kw": 500,
+      "pv_kw": 200,
+      "wind_kw": 0,
+      "diesel_kw": 0,
+      "grid_buy_kw": 400,
+      "grid_sell_kw": 0,
+      "battery_charge_kw": 100,
+      "battery_discharge_kw": 0,
+      "soc_pct": 59.5
+    },
+    {
+      "period": 2,
+      "start": "01:00",
+      "end": "02:00",
+      "duration_h": 1.0,
+      "load_kw": 600,
+      "pv_kw": 400,
+      "wind_kw": 0,
+      "diesel_kw": 0,
+      "grid_buy_kw": 100,
+      "grid_sell_kw": 0,
+      "battery_charge_kw": 0,
+      "battery_discharge_kw": 100,
+      "soc_pct": 48.9737
+    },
+    {
+      "period": 3,
+      "start": "02:00",
+      "end": "03:00",
+      "duration_h": 1.0,
+      "load_kw": 400,
+      "pv_kw": 200,
+      "wind_kw": 100,
+      "diesel_kw": 0,
+      "grid_buy_kw": 0,
+      "grid_sell_kw": 0,
+      "battery_charge_kw": 0,
+      "battery_discharge_kw": 100,
+      "soc_pct": 38.4474
+    },
+    {
+      "period": 4,
+      "start": "03:00",
+      "end": "04:00",
+      "duration_h": 1.0,
+      "load_kw": 300,
+      "pv_kw": 0,
+      "wind_kw": 0,
+      "diesel_kw": 0,
+      "grid_buy_kw": 500,
+      "grid_sell_kw": 0,
+      "battery_charge_kw": 200,
+      "battery_discharge_kw": 0,
+      "soc_pct": 57.4474
+    }
+  ]
+}
